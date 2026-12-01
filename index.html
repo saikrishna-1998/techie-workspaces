@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coworking Workstations Bengaluru</title>
+<meta name="description" content="Fully furnished workstations for daily, weekly and monthly rent in Bengaluru, with 10-seater and 4-seater meeting rooms and a city-view pantry. Techie Associates Software Solutions Pvt. Ltd.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, calm corporate; the office photos do the selling.
+   IDEA: a building directory board — clean navy wayfinding over real rooms.
+   PICTURE: the actual open-plan aisle photo, full bleed, under a navy veil.
+   COLOUR+TYPE: navy field, white, light blue panels, the logo's yellow as the one accent; Manrope + Inter.
+   LAYOUT: hash-routed pages, full-width photo bands, cards in minmax grids, stacks below 600px. */
+:root{color-scheme:light;--navy:#0c2148;--navy2:#13306a;--blue:#1d5fd1;--sky:#eaf2fc;--sky2:#d5e5f8;--yel:#f5c518;--ink:#0f1b2e;--mute:#55627a;--line:#dbe3ee;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.4vw,60px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;color:var(--navy)}
+h3{font-size:20px;font-weight:700;color:var(--navy)}
+p{margin:0 0 1em;max-width:68ch}
+a{color:var(--blue)}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+.sky{background:var(--sky)}.navy{background:var(--navy);color:#fff}.navy h2,.navy h3{color:#fff}
+.lead{font-size:18px;color:var(--mute)}.navy .lead{color:#c9d6ee}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;border:2px solid transparent;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.y{background:var(--yel);color:var(--navy)}.btn.b{background:var(--blue);color:#fff}
+.btn.o{border-color:currentColor;color:inherit;background:transparent}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy);margin-right:auto}
+.logo b{font:800 17px/1.1 Manrope,sans-serif;display:block}.logo small{font-size:12px;color:var(--mute)}
+.logo img{height:46px;width:auto}@media(max-width:600px){.logo img{height:36px}}
+nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:10px 11px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}
+nav a:hover,nav a[aria-current]{background:var(--sky);color:var(--navy)}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:46px;height:46px;font-size:20px;cursor:pointer}
+@media(max-width:1060px){#menu{display:block}nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:8px max(5vw,16px) 16px}nav.open{display:block}nav ul{flex-direction:column}.bar>.btn{display:none}}
+/* views */
+.view{display:none}.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.view.on{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+/* hero */
+.hero{position:relative;min-height:min(84vh,760px);display:flex;align-items:flex-end;color:#fff;padding:clamp(40px,7vw,96px) max(5vw,16px)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(8,22,52,.92) 0%,rgba(8,22,52,.72) 45%,rgba(8,22,52,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}.hero h1,.hero p,.page-hero h1,.page-hero p{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.hero p{font-size:clamp(17px,1.6vw,20px);color:#dce6f7}
+.hero h1 span{display:block}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.page-hero{position:relative;color:#fff;padding:clamp(56px,8vw,110px) max(5vw,16px) clamp(32px,4vw,56px)}
+.page-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.page-hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,22,52,.55),rgba(8,22,52,.88))}
+.page-hero .wrap{position:relative;z-index:2}.page-hero h1{margin:0}.page-hero p{color:#dce6f7;margin:.6em 0 0}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--navy);color:#fff}
+.stats div{padding:26px 20px;border-right:1px solid rgba(255,255,255,.12)}
+.stats strong{display:block;font:800 clamp(30px,3.4vw,44px)/1 Manrope,sans-serif;color:var(--yel)}
+.stats span{font-size:14px;color:#c9d6ee}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:last-child{grid-column:1/-1}}
+/* grids & cards */
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.g3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+@media(max-width:800px){.g2{grid-template-columns:minmax(0,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column}
+.card .btn{margin-top:auto}
+.ph{border-radius:16px;overflow:hidden;aspect-ratio:4/3;background:var(--sky2)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ticks{list-style:none;padding:0;margin:0 0 20px}
+.ticks li{padding:6px 0 6px 30px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:11px;width:18px;height:18px;border-radius:50%;background:var(--sky2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%231d5fd1' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat}
+.ico{width:44px;height:44px;border-radius:12px;background:var(--sky);display:grid;place-items:center;margin-bottom:14px}
+.ico svg{width:24px;height:24px;stroke:var(--blue);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.price{font:800 30px/1.1 Manrope,sans-serif;color:var(--navy);margin:6px 0 14px}
+.price small{font:500 14px Inter;color:var(--mute)}
+.price.req{font-size:22px}
+.tag{display:inline-block;background:var(--yel);color:var(--navy);font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;margin-bottom:10px;align-self:flex-start}
+.card.feat{border:2px solid var(--blue);box-shadow:0 14px 40px rgba(13,40,90,.12)}
+.note{font-size:14px;color:var(--mute);background:var(--sky);border-left:4px solid var(--yel);padding:12px 16px;border-radius:8px;max-width:none}
+/* strip carousel */
+.strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.strip button{flex:0 0 min(78vw,420px);scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;text-align:left}
+.strip img{aspect-ratio:4/3;object-fit:cover;border-radius:14px;width:100%}
+.strip span{display:block;font-size:14px;color:var(--mute);margin-top:6px}
+.arrows{display:flex;gap:8px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:18px;color:var(--navy)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+/* gallery */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chips button{min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font:500 14px Inter;cursor:pointer;color:var(--ink)}
+.chips button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.grid button{border:0;padding:0;background:var(--sky2);border-radius:12px;overflow:hidden;cursor:zoom-in;aspect-ratio:4/3}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.grid button:hover img{transform:scale(1.04)}
+#lb{position:fixed;inset:0;background:rgba(5,12,28,.94);z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:8px}
+#lb p{color:#dce6f7;margin:12px 0 0;text-align:center}
+#lb .x,#lb .pv,#lb .nx{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px;cursor:pointer}
+#lb .x{top:16px;right:16px}#lb .pv{left:12px;top:50%}#lb .nx{right:12px;top:50%}
+/* forms */
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;color:var(--navy);margin-bottom:6px}
+label i{color:#c62828;font-style:normal}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:1px solid #c4d0e0;border-radius:10px;font:16px Inter,sans-serif;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}}
+.err{color:#c62828;font-size:14px;min-height:1em}
+.done{display:none;background:#fff;border:2px solid var(--blue);border-radius:16px;padding:24px}
+.done.on{display:block}
+.done pre{white-space:pre-wrap;background:var(--sky);padding:14px;border-radius:10px;font:14px/1.5 Inter,sans-serif;margin:12px 0}
+.done .cta{margin-top:12px}
+.formcard{background:#fff;border-radius:18px;padding:clamp(20px,3vw,36px);box-shadow:0 20px 50px rgba(10,30,70,.10);border:1px solid var(--line)}
+.est{background:var(--navy);color:#fff;border-radius:16px;padding:26px}
+.est strong{display:block;font:800 clamp(28px,3vw,38px)/1.1 Manrope;color:var(--yel);margin:8px 0}
+.est label{color:#fff}
+.est .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}
+@media(max-width:600px){.est .row{grid-template-columns:minmax(0,1fr)}}
+.bulk{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.bulk button{min-height:84px;border-radius:14px;border:1px solid var(--line);background:#fff;cursor:pointer;font:700 22px Manrope;color:var(--navy)}
+.bulk button small{display:block;font:500 13px Inter;color:var(--mute)}
+.bulk button:hover{border-color:var(--blue);background:var(--sky)}
+.map{border-radius:16px;background:var(--sky2) repeating-linear-gradient(45deg,transparent 0 22px,rgba(255,255,255,.5) 22px 24px);min-height:240px;display:grid;place-items:center;text-align:center;padding:24px;color:var(--navy)}
+.kv{list-style:none;padding:0;margin:0 0 20px}.kv li{padding:10px 0;border-bottom:1px solid var(--line)}.kv b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+footer{background:#081733;color:#b8c6e0;padding:40px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+footer a{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.wa svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <a class="logo" href="#home" aria-label="Techie Associates Workspaces, home">
+    <img src="logo.png" alt="Techie Associates" width="175" height="46">
+  </a>
+  <button id="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav"><ul>
+    <li><a href="#home">Home</a></li><li><a href="#workstations">Workstations</a></li><li><a href="#meeting-rooms">Meeting rooms</a></li><li><a href="#amenities">Amenities</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn y" href="#book">Book now</a>
+</div></header>
+
+<main>
+<!-- HOME -->
+<section class="view" id="v-home" data-title="Coworking Workstations Bengaluru">
+  <div class="hero">
+    <img src="floor-aisle.jpg" alt="Open-plan office floor with rows of white workstations, colour-panel desk screens and city view windows">
+    <div class="wrap">
+      <h1><span>Your space.</span><span>Your workstation.</span><span style="color:var(--yel)">Your flexibility.</span></h1>
+      <p>Looking for a professional workspace for a day, a week, or a month?</p>
+      <p>Discover fully furnished, city-view workstations filled with natural light, and premium office facilities designed for freelancers, startups, remote professionals, and growing teams.</p>
+      <div class="cta"><a class="btn y" href="#workstations">Explore workspaces</a><a class="btn o" href="#book">Book your workstation</a></div>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="band"><div class="wrap">
+    <h2>Everything you need to start working today</h2>
+    <div class="g3" style="margin-top:28px">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v9M19 10v9M14 10v9h5"/><path d="M14 14h5"/></svg></div><h3>City-view, furnished desks</h3><p>Naturally lit workstations along floor-to-ceiling windows, each with a worktable, ergonomic chair and lockable under-desk storage.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Daily, weekly or monthly</h3><p>Rent one desk or several, for as long as your project needs, from a single day to a few months.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg></div><h3>Premium facilities</h3><p>Two acoustically panelled meeting rooms, a reception lounge and a pantry with a view across the city.</p></div>
+    </div>
+  </div></div>
+  <div class="band sky"><div class="wrap g2">
+    <div class="ph"><img src="pantry.jpg" alt="Pantry with high table, grey stools, floor-to-ceiling glass and city view, kitchenette with sink at the back"></div>
+    <div><h2>Take a break with a view.</h2><p class="lead">Enjoy your workday in a comfortable office environment with a dedicated pantry and beautiful city views.</p>
+    <ul class="ticks"><li>Seating for 7</li><li>Floor-to-ceiling glass windows</li><li>Refrigerator, oven and washbasin</li></ul>
+    <a class="btn b" href="#amenities">See all amenities</a></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><h2 style="margin:0">Inside the office</h2><div class="arrows"><button data-s="-1" aria-label="Previous photos">←</button><button data-s="1" aria-label="Next photos">→</button></div></div>
+    <div class="strip" id="strip"></div>
+  </div></div>
+  <div class="band navy"><div class="wrap g2">
+    <div><h2>Ready when you are</h2><p class="lead">Tell us how many desks you need and for how long. Our office team will confirm availability and pricing.</p></div>
+    <div class="cta" style="justify-content:flex-end"><a class="btn y" href="#book">Submit booking enquiry</a><a class="btn o" href="#pricing">View plans</a></div>
+  </div></div>
+</section>
+
+<!-- WORKSTATIONS -->
+<section class="view" id="v-workstations" data-title="Workstations for Rent | Bengaluru">
+  <div class="page-hero"><img src="floor-view.jpg" alt=""><div class="wrap"><h1>Workstations</h1><p>A complete, furnished, ready-to-use desk from the moment you arrive.</p></div></div>
+  <div class="band"><div class="wrap g2">
+    <div class="ph"><img src="zone-window.jpg" alt="Row of white workstations with blue, frosted and yellow desk screens beside large windows"></div>
+    <div><h2>What every desk includes</h2>
+      <ul class="ticks"><li>Individual worktable with a flip-top cable port</li><li>Comfortable mesh-back office chair</li><li>Personal under-desk storage cabinet with lock</li><li>City-view, fully naturally lit workstations along floor-to-ceiling windows</li><li>Air-conditioned floor with DG power backup</li></ul>
+      <p class="lead" id="ws-count"></p></div>
+  </div></div>
+  <div class="band sky"><div class="wrap"><h2>Rental plans</h2>
+    <div class="g3" id="plans" style="margin-top:24px"></div>
+    <p class="note" style="margin-top:20px">Prices and availability are confirmed by our office team before any booking is final.</p>
+  </div></div>
+  <div class="band"><div class="wrap"><div class="g3">
+    <div class="ph"><img src="floor-b.jpg" alt="Workstation clusters with colour screens and storage pedestals"></div>
+    <div class="ph"><img src="zone-pantry.jpg" alt="Workstations near the windows with a fiddle-leaf fig plant"></div>
+    <div class="ph"><img src="floor-c.jpg" alt="Long aisle between desk rows with mural walls"></div>
+  </div></div></div>
+</section>
+
+<!-- MEETING ROOMS -->
+<section class="view" id="v-meeting-rooms" data-title="Meeting Rooms | Bengaluru">
+  <div class="page-hero"><img src="room10-c.jpg" alt=""><div class="wrap"><h1>Meeting rooms</h1><p>Book by the hour, half day or full day.</p></div></div>
+  <div class="band"><div class="wrap g2">
+    <div class="ph"><img src="room10-c.jpg" alt="10-seater meeting room with long wooden table, grey chairs and wall-mounted screen"></div>
+    <div><span class="tag">Room 1</span><h2>10-seater meeting room</h2>
+      <ul class="ticks"><li>Spacious meeting environment</li><li>Professional seating around a central table</li><li>Wall-mounted display screen and glass whiteboard</li><li>For team meetings, client discussions and presentations</li></ul>
+      <div id="r10"></div></div>
+  </div></div>
+  <div class="band sky"><div class="wrap g2">
+    <div><span class="tag">Room 2</span><h2>4-seater meeting room</h2>
+      <ul class="ticks"><li>Private, acoustically panelled room</li><li>Round table with built-in power box</li><li>For small teams, interviews and consultations</li><li>Business discussions in a quiet setting</li></ul>
+      <div id="r4"></div></div>
+    <div class="ph"><img src="room4-b.jpg" alt="4-seater meeting room with round table, four chairs, ring pendant light and a plant by the window"></div>
+  </div></div>
+  <div class="band"><div class="wrap g2" style="align-items:start">
+    <div><h2>Meeting room enquiry</h2><p class="lead">Pick a room and a slot. We'll confirm availability and the rate.</p>
+      <div class="ph" style="margin-top:20px"><img src="room10-b.jpg" alt="10-seater meeting room with glass whiteboard and patterned acoustic wall panels"></div></div>
+    <div class="formcard">
+      <form id="f-room" novalidate>
+        <div><label for="rm-room">Room <i>*</i></label><select id="rm-room" required><option>10-seater meeting room</option><option>4-seater meeting room</option></select></div>
+        <div><label for="rm-slot">Duration <i>*</i></label><select id="rm-slot" required><option>Hourly</option><option>Half day</option><option>Full day</option></select></div>
+        <div><label for="rm-date">Date <i>*</i></label><input id="rm-date" type="date" required></div>
+        <div><label for="rm-time">Start time</label><input id="rm-time" type="time"></div>
+        <div><label for="rm-name">Your name <i>*</i></label><input id="rm-name" autocomplete="name" required></div>
+        <div><label for="rm-phone">Mobile number <i>*</i></label><input id="rm-phone" type="tel" autocomplete="tel" required></div>
+        <div class="full"><label for="rm-email">Email address <i>*</i></label><input id="rm-email" type="email" autocomplete="email" required></div>
+        <div class="full"><label for="rm-notes">Notes</label><textarea id="rm-notes" placeholder="Number of attendees, screen or whiteboard needs…"></textarea></div>
+        <p class="err full" role="alert"></p>
+        <div class="full"><button class="btn b" type="submit">Submit room enquiry</button></div>
+      </form>
+      <div class="done" aria-live="polite"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- AMENITIES -->
+<section class="view" id="v-amenities" data-title="Amenities & City-View Pantry | Bengaluru">
+  <div class="page-hero"><img src="pantry.jpg" alt=""><div class="wrap"><h1>Amenities</h1><p>A finished, fully fitted office, not a shell.</p></div></div>
+  <div class="band"><div class="wrap g2">
+    <div class="ph"><img src="pantry.jpg" alt="Pantry seating beside tall windows looking out over the city"></div>
+    <div><h2>Take a break with a view.</h2><p class="lead">Enjoy your workday in a comfortable office environment with a dedicated pantry and beautiful city views.</p>
+      <ul class="ticks"><li>Seating capacity for 7 people</li><li>Beautiful glass windows with a panoramic city view</li><li>Refrigerator</li><li>Oven</li><li>Washbasin</li><li>Comfortable seating arrangement</li></ul></div>
+  </div></div>
+  <div class="band sky"><div class="wrap"><h2>Complete office facilities</h2>
+    <div class="g3" id="amen" style="margin-top:24px"></div>
+  </div></div>
+  <div class="band"><div class="wrap g2">
+    <div><h2>A welcoming front desk</h2><p class="lead">Guests and clients arrive at a staffed reception with a waiting lounge, so your first impression is a professional one.</p></div>
+    <div class="ph"><img src="reception.jpg" alt="Reception with curved white desk, backlit company sign, grey sofa and armchair"></div>
+  </div></div>
+</section>
+
+<!-- PRICING -->
+<section class="view" id="v-pricing" data-title="Workstation Pricing | Bengaluru">
+  <div class="page-hero"><img src="floor-d.jpg" alt=""><div class="wrap"><h1>Pricing</h1><p>Simple passes for one workstation. Bigger teams, ask us for a quote.</p></div></div>
+  <div class="band"><div class="wrap">
+    <div class="g3" id="passes"></div>
+    <p class="note" style="margin-top:20px">Actual prices and availability will be confirmed by our office team. Taxes, if applicable, are shown on your quote.</p>
+  </div></div>
+  <div class="band sky"><div class="wrap g2" style="align-items:start">
+    <div class="est" aria-live="polite">
+      <h3>Rental estimate</h3>
+      <div class="row">
+        <div><label for="e-n">Desks</label><input id="e-n" type="number" min="1" max="37" value="1"></div>
+        <div><label for="e-t">Plan</label><select id="e-t"><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="monthly">Monthly</option></select></div>
+        <div><label for="e-d">How many</label><input id="e-d" type="number" min="1" max="36" value="1"></div>
+      </div>
+      <div id="e-out"></div>
+      <button class="btn y" id="e-go" type="button">Enquire for this</button>
+    </div>
+    <div><h2>Need more than one desk?</h2><p class="lead">Pick a team size and we'll start a group enquiry for you.</p>
+      <div class="bulk" id="bulk"></div></div>
+  </div></div>
+</section>
+
+<!-- GALLERY -->
+<section class="view" id="v-gallery" data-title="Office Photo Gallery | Bengaluru">
+  <div class="band"><div class="wrap"><h1 style="color:var(--navy)">Gallery</h1><p class="lead">Every photo is of our own office. Tap any image to enlarge.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filter photos"></div>
+    <div class="grid" id="grid"></div>
+  </div></div>
+</section>
+
+<!-- BOOK -->
+<section class="view" id="v-book" data-title="Book a Workstation | Bengaluru">
+  <div class="page-hero"><img src="zone-rooms.jpg" alt=""><div class="wrap"><h1>Booking enquiry</h1><p>Tell us what you need. Your desk is reserved only after our team confirms availability and payment.</p></div></div>
+  <div class="band sky"><div class="wrap g2" style="align-items:start">
+    <div class="formcard">
+      <form id="f-book" novalidate>
+        <div><label for="b-name">Customer name <i>*</i></label><input id="b-name" autocomplete="name" required></div>
+        <div><label for="b-co">Company name</label><input id="b-co" autocomplete="organization"></div>
+        <div><label for="b-email">Email address <i>*</i></label><input id="b-email" type="email" autocomplete="email" required></div>
+        <div><label for="b-phone">Mobile number <i>*</i></label><input id="b-phone" type="tel" autocomplete="tel" required></div>
+        <div><label for="b-n">Workstations required <i>*</i></label><input id="b-n" type="number" min="1" max="37" value="1" required></div>
+        <div><label for="b-t">Rental type <i>*</i></label><select id="b-t" required><option>Daily</option><option>Weekly</option><option>Monthly</option></select></div>
+        <div><label for="b-s">Start date <i>*</i></label><input id="b-s" type="date" required></div>
+        <div><label for="b-e">End date <i>*</i></label><input id="b-e" type="date" required></div>
+        <div class="full"><label for="b-x">Additional requirements</label><textarea id="b-x" placeholder="Meeting room hours, seating together, timings…"></textarea></div>
+        <p class="err full" role="alert"></p>
+        <div class="full"><button class="btn b" type="submit">Submit booking enquiry</button></div>
+      </form>
+      <div class="done" aria-live="polite"></div>
+    </div>
+    <div><h2>How booking works</h2>
+      <ul class="ticks"><li>Send your enquiry by email or WhatsApp</li><li>Our office team checks desk availability for your dates</li><li>You receive the price and payment details</li><li>Your workstation is confirmed once payment is verified</li></ul>
+      <div class="ph"><img src="floor-view.jpg" alt="Workstations along floor-to-ceiling windows"></div></div>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="view" id="v-contact" data-title="Contact Us | Bengaluru Coworking">
+  <div class="page-hero"><img src="reception.jpg" alt=""><div class="wrap"><h1>Contact us</h1><p>Visit, call or write. We're happy to show you around.</p></div></div>
+  <div class="band"><div class="wrap g2" style="align-items:start">
+    <div>
+      <ul class="kv" id="kv"></ul>
+      <div class="cta" id="c-cta" style="margin:0 0 24px"></div>
+      <div class="map" id="map"></div>
+    </div>
+    <div class="formcard">
+      <h3>Send us a message</h3>
+      <form id="f-contact" novalidate>
+        <div><label for="c-name">Name <i>*</i></label><input id="c-name" autocomplete="name" required></div>
+        <div><label for="c-phone">Mobile number</label><input id="c-phone" type="tel" autocomplete="tel"></div>
+        <div class="full"><label for="c-email">Email address <i>*</i></label><input id="c-email" type="email" autocomplete="email" required></div>
+        <div class="full"><label for="c-msg">Message <i>*</i></label><textarea id="c-msg" required></textarea></div>
+        <p class="err full" role="alert"></p>
+        <div class="full"><button class="btn b" type="submit">Send message</button></div>
+      </form>
+      <div class="done" aria-live="polite"></div>
+    </div>
+  </div></div>
+  <div class="band sky"><div class="wrap g3">
+    <div class="ph"><img src="reception.jpg" alt="Reception and waiting lounge"></div>
+    <div class="ph"><img src="floor-aisle.jpg" alt="Open office floor"></div>
+    <div class="ph"><img src="pantry.jpg" alt="City-view pantry"></div>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div><b style="color:#fff">Techie Associates Software Solutions Pvt. Ltd.</b><br>SST Z-Hub by Sumadhura, Pattandur Agrahara, K.R. Puram, Bengaluru 560066</div>
+  <div id="f-contact-info"></div>
+  <div>© <span id="yr"></span> Techie Associates Software Solutions Pvt. Ltd.</div>
+</div></footer>
+
+<a class="wa" id="wa" href="#contact" aria-label="WhatsApp enquiry"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous photo">‹</button><button class="nx" aria-label="Next photo">›</button>
+  <img alt=""><p></p>
+</div>
+
+<script>
+{
+/* ===== SITE SETTINGS — the owner edits only this block ===== */
+const CONFIG = {
+  company: 'Techie Associates Software Solutions Pvt. Ltd.',
+  email: 'info@techieassociates.com',
+  phone: '',            // e.g. '+91 98450 00000'  (shown on the site when filled)
+  whatsapp: '',         // digits only with country code, e.g. '919845000000'
+  address: 'SST Z-Hub by Sumadhura, Sy. No. 107, Pattandur Agrahara Village, K.R. Puram Hobli, Bengaluru, Karnataka 560066',
+  mapUrl: 'https://maps.app.goo.gl/4xceE2wBZMRL3nqs9',           // paste a Google Maps link to your building
+  totalDesks: 57, employeeDesks: 20, rentalDesks: 37,
+  desksFreeNow: null,   // set a number (e.g. 30) to show current availability
+  prices: { daily: null, weekly: null, monthly: null },               // ₹ per desk; null = "Price on request"
+  rooms: { r10: { hour: null, half: null, full: null }, r4: { hour: null, half: null, full: null } }
+};
+/* ========================================================== */
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr = n => '₹' + Number(n).toLocaleString('en-IN');
+const priceHTML = (n, unit) => n ? `<div class="price">${inr(n)} <small>/ desk / ${unit}</small></div>` : `<div class="price req">Price on request</div>`;
+const waLink = t => CONFIG.whatsapp ? `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}` : '';
+const mailLink = (subj, t) => `mailto:${CONFIG.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(t)}`;
+
+/* photos */
+const P = [
+ ['floor-aisle','Office Overview','Open-plan floor and central aisle'],['floor-view','Office Overview','Workstations along the city-facing windows'],['floor-b','Office Overview','Desk clusters and mural wall'],['floor-c','Office Overview','The main workspace'],
+ ['zone-window','Individual Workstations','Window-side workstations'],['zone-pantry','Individual Workstations','Workstations near the pantry'],['zone-rooms','Individual Workstations','Desks beside the meeting rooms'],['floor-d','Individual Workstations','Workstations with monitors set up'],
+ ['floor-c','Workstation Furniture','Worktable, mesh chair and lockable storage pedestal'],['zone-window','Workstation Furniture','Flip-top cable ports on every desk'],
+ ['room10-c','Meeting Rooms','10-seater room with display screen'],['room10-b','Meeting Rooms','10-seater room with glass whiteboard'],['room10-a','Meeting Rooms','10-seater room looking towards the 4-seater'],['rooms-both','Meeting Rooms','Both meeting rooms'],['room4-b','Meeting Rooms','4-seater meeting room'],['room4-a','Meeting Rooms','4-seater room with acoustic panels'],
+ ['pantry','Pantry and City View','Pantry with city view and kitchenette'],
+ ['reception','Office Interiors','Reception and waiting lounge'],['cabin-a','Office Interiors','Private cabin with display shelves'],['cabin-b','Office Interiors','Private cabin'],['cabin-c','Office Interiors','Cabin lounge corner by the window']
+].map(([f,c,t])=>({f,c,t}));
+const uniq = P.filter((p,i)=>P.findIndex(q=>q.f===p.f)===i);
+
+/* stats */
+$('#stats').innerHTML = [[CONFIG.totalDesks,'Total workstations'],[CONFIG.rentalDesks,'Workstations for rent'],['10','Seater meeting room'],['4','Seater meeting room'],['7','Seater city-view pantry']]
+  .map(([n,l])=>`<div><strong>${esc(n)}</strong><span>${esc(l)}</span></div>`).join('');
+$('#ws-count').textContent = `${CONFIG.rentalDesks} of our ${CONFIG.totalDesks} workstations are set aside for rental, separate from the ${CONFIG.employeeDesks} used by our own team.` + (CONFIG.desksFreeNow!=null ? ` ${CONFIG.desksFreeNow} are free right now.` : '');
+
+/* plans + passes */
+const plans = [
+ {k:'daily',t:'Daily rental',pass:'Daily pass',u:'day',d:'Flexible workspace for professionals who need an office for one day.',last:'Flexible daily usage'},
+ {k:'weekly',t:'Weekly rental',pass:'Weekly pass',u:'week',d:'Ideal for short-term projects, temporary assignments, and business visits.',last:'Flexible weekly usage',feat:1},
+ {k:'monthly',t:'Monthly rental',pass:'Monthly pass',u:'month',d:'A convenient solution for professionals and small businesses requiring a temporary workspace.',last:'Extended workspace access'}];
+$('#plans').innerHTML = plans.map(p=>`<div class="card${p.feat?' feat':''}"><h3>${p.t}</h3>${priceHTML(CONFIG.prices[p.k],p.u)}<p>${p.d}</p><button class="btn b" data-plan="${p.k}">Book now</button></div>`).join('')
+ + `<div class="card"><h3>Project-based rental</h3><div class="price req">Custom quote</div><p>Need desks for a fixed project period or a team? We'll put together a plan around your dates.</p><button class="btn o" data-plan="custom" style="color:var(--blue)">Enquire</button></div>`;
+$('#passes').innerHTML = plans.map(p=>`<div class="card${p.feat?' feat':''}">${p.feat?'<span class="tag">Popular for projects</span>':''}<h3>${p.pass}</h3>${priceHTML(CONFIG.prices[p.k],p.u)}<ul class="ticks"><li>One workstation</li><li>Fully furnished desk</li><li>Office chair</li><li>Under-desk storage cabinet</li><li>${p.last}</li></ul><button class="btn ${p.feat?'y':'b'}" data-plan="${p.k}">Book now</button></div>`).join('');
+
+/* rooms */
+const roomBox = r => { const x = CONFIG.rooms[r]; const any = x.hour||x.half||x.full;
+  return any ? `<p><b>Rates:</b> ${[['hour','per hour'],['half','half day'],['full','full day']].filter(([k])=>x[k]).map(([k,l])=>`${inr(x[k])} ${l}`).join(' · ')}</p>` : `<p><b>Rates:</b> on request, for hourly, half-day and full-day use.</p>`; };
+$('#r10').innerHTML = roomBox('r10') + `<a class="btn b" href="#room-form" data-room="10-seater meeting room">Enquire for this room</a>`;
+$('#r4').innerHTML = roomBox('r4') + `<a class="btn b" href="#room-form" data-room="4-seater meeting room">Enquire for this room</a>`;
+
+/* amenities */
+const ic = {desk:'<path d="M3 10h18M5 10v9M19 10v9M14 10v9h5M14 14h5"/>',room:'<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',cup:'<path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h2a2 2 0 0 1 0 4h-2M8 2v3M12 2v3"/>',air:'<path d="M3 8h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',fire:'<path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-5 5-5 8a7 7 0 0 0 7 7z"/>',plug:'<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>',batt:'<rect x="2" y="7" width="17" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4"/>',wash:'<path d="M7 3a2 2 0 1 0 0 .1M5 21v-7H4l1-6h4l1 6H9v7M17 3a2 2 0 1 0 0 .1M15 21v-6h-2l2-7h4l2 7h-2v6"/>',bell:'<path d="M3 18h18M5 18a7 7 0 0 1 14 0M12 8V6"/>'};
+$('#amen').innerHTML = [['desk','Furnished workstations','Worktable, ergonomic chair and lockable storage at every desk.'],['room','Two meeting rooms','10-seater with screen and whiteboard; private 4-seater.'],['cup','City-view pantry','Seats 7, with refrigerator, oven and washbasin.'],['bell','Reception & lounge','A staffed front desk and waiting area for your guests.'],['air','Air-conditioned floor','Ceiling cassette air conditioning throughout.'],['plug','Power at every desk','Flip-top cable ports built into the worktables.'],['eye','CCTV monitored','Camera coverage across the office.'],['fire','Fire safety','Sprinklers, smoke detectors and extinguishers.'],['sun','Natural light & city views','Fully naturally lit workstations with city views through floor-to-ceiling windows.'],['bolt','DG power backup','Diesel generator backup keeps the office running through power cuts.'],['batt','Inverter support','Inverter backup for essential electronics.'],['wash','Common washrooms','Clean common washrooms on the floor.']]
+ .map(([i,t,d])=>`<div class="card"><div class="ico"><svg viewBox="0 0 24 24">${ic[i]}</svg></div><h3>${t}</h3><p style="margin:0">${d}</p></div>`).join('');
+
+/* home strip */
+const stripSet = ['floor-aisle','room10-c','pantry','zone-window','room4-b','reception','floor-view','room10-b'].map(f=>uniq.find(p=>p.f===f));
+$('#strip').innerHTML = stripSet.map(p=>`<button data-f="${p.f}"><img loading="lazy" src="${p.f}-s.jpg" alt="${esc(p.t)}"><span>${esc(p.t)}</span></button>`).join('');
+$$('.arrows button').forEach(b=>b.onclick=()=>{const s=$('#strip');s.scrollBy({left:+b.dataset.s*s.clientWidth*.8,behavior:'smooth'})});
+
+/* gallery */
+const cats = ['All','Office Overview','Individual Workstations','Workstation Furniture','Meeting Rooms','Pantry and City View','Office Interiors'];
+let cur = 'All', list = [], idx = 0;
+const drawGrid = () => { const items = cur==='All' ? uniq : P.filter(p=>p.c===cur);
+  $('#grid').innerHTML = items.map(p=>`<button data-f="${p.f}" data-g="1" aria-label="Enlarge: ${esc(p.t)}"><img loading="lazy" src="${p.f}-s.jpg" alt="${esc(p.t)}"></button>`).join('');
+  $$('#chips button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.c===cur)); list = items; };
+$('#chips').innerHTML = cats.map(c=>`<button data-c="${c}">${c}</button>`).join('');
+$('#chips').onclick = e => { const b = e.target.closest('button'); if(b){cur=b.dataset.c;drawGrid()} };
+drawGrid();
+
+/* lightbox */
+const lb = $('#lb'); let lastFocus;
+const show = () => { const p = list[idx]; lb.querySelector('img').src = `${p.f}.jpg`; lb.querySelector('img').alt = p.t; lb.querySelector('p').textContent = `${p.t} · ${idx+1} of ${list.length}`; };
+const open = (f, set) => { list = set; idx = Math.max(0, set.findIndex(p=>p.f===f)); lastFocus = document.activeElement; show(); lb.classList.add('on'); lb.querySelector('.x').focus(); };
+const close = () => { lb.classList.remove('on'); lastFocus && lastFocus.focus(); };
+const step = d => { idx = (idx + d + list.length) % list.length; show(); };
+document.addEventListener('click', e => { const b = e.target.closest('[data-f]'); if(!b) return;
+  if (b.dataset.g) { const items = cur==='All' ? uniq : P.filter(p=>p.c===cur); open(b.dataset.f, items); } else open(b.dataset.f, stripSet); });
+lb.querySelector('.x').onclick = close; lb.querySelector('.pv').onclick = () => step(-1); lb.querySelector('.nx').onclick = () => step(1);
+lb.onclick = e => { if (e.target === lb) close(); };
+document.addEventListener('keydown', e => { if(!lb.classList.contains('on')) return; if(e.key==='Escape') close(); if(e.key==='ArrowLeft') step(-1); if(e.key==='ArrowRight') step(1); });
+
+/* estimator */
+const units = {daily:'day',weekly:'week',monthly:'month'};
+const est = () => { const n = Math.max(1, +$('#e-n').value||1), t = $('#e-t').value, d = Math.max(1, +$('#e-d').value||1), p = CONFIG.prices[t];
+  const what = `${n} desk${n>1?'s':''} × ${d} ${units[t]}${d>1?'s':''}`;
+  $('#e-out').innerHTML = p ? `<span>${esc(what)}</span><strong>${inr(p*n*d)}</strong><p style="color:#c9d6ee;font-size:14px">Indicative estimate. Our team confirms the final price and availability.</p>`
+    : `<span>${esc(what)}</span><strong>Quote on request</strong><p style="color:#c9d6ee;font-size:14px">Rates are being finalised. Send this as an enquiry and our team will reply with a price.</p>`; };
+['#e-n','#e-t','#e-d'].forEach(s=>$(s).addEventListener('input', est)); est();
+$('#e-go').onclick = () => { $('#b-n').value = Math.max(1, +$('#e-n').value||1); $('#b-t').value = $('#e-t').selectedOptions[0].text; location.hash = 'book'; };
+$('#bulk').innerHTML = [[2,'Pair'],[5,'Small team'],[10,'Team'],['10+','Large team']].map(([n,l])=>`<button data-n="${n}">${n} desks<small>${l}</small></button>`).join('');
+$('#bulk').onclick = e => { const b = e.target.closest('button'); if(!b) return; $('#b-n').value = b.dataset.n==='10+' ? 11 : b.dataset.n; if(b.dataset.n==='10+') $('#b-x').value = 'We need more than 10 workstations. '; location.hash = 'book'; };
+document.addEventListener('click', e => { const b = e.target.closest('[data-plan]'); if(!b) return;
+  if (b.dataset.plan==='custom') $('#b-x').value = 'Project-based rental: '; else $('#b-t').value = b.dataset.plan[0].toUpperCase()+b.dataset.plan.slice(1);
+  location.hash = 'book'; });
+document.addEventListener('click', e => { const b = e.target.closest('[data-room]'); if(!b) return; e.preventDefault(); $('#rm-room').value = b.dataset.room; $('#f-room').scrollIntoView({behavior:'smooth',block:'center'}); $('#rm-room').focus({preventScroll:true}); });
+
+/* forms: validate, then hand the visitor a ready message for email / WhatsApp — nothing is claimed as sent */
+const today = new Date(Date.now() - new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+['#b-s','#b-e','#rm-date'].forEach(s=>$(s).min = today);
+$('#b-s').addEventListener('change', () => { $('#b-e').min = $('#b-s').value || today; });
+const okEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), okPhone = v => v.replace(/\D/g,'').length >= 10;
+const handle = (form, subject, build, check) => { const f = $(form), err = f.querySelector('.err'), done = f.nextElementSibling;
+  f.addEventListener('submit', e => { e.preventDefault(); err.textContent = '';
+    const bad = [...f.querySelectorAll('[required]')].find(i => !i.value.trim());
+    if (bad) { err.textContent = `Please fill in “${bad.labels[0].textContent.replace('*','').trim()}”.`; bad.focus(); return; }
+    const msg = check(); if (msg) { err.textContent = msg; return; }
+    const text = build(); const wa = waLink(text);
+    done.innerHTML = `<h3>Your enquiry is ready to send</h3><p>Choose how to send it below. This is an enquiry only: our office team will confirm availability and payment before anything is booked.</p><pre>${esc(text)}</pre>
+      <div class="cta"><a class="btn b" href="${mailLink(subject,text)}">Send by email</a>${wa?`<a class="btn y" href="${wa}" target="_blank" rel="noopener">Send on WhatsApp</a>`:''}<button class="btn o" type="button" data-copy style="color:var(--blue)">Copy text</button><button class="btn o" type="button" data-edit style="color:var(--mute)">Edit</button></div>
+      <p style="font-size:14px;color:var(--mute);margin-top:12px">If your email app does not open, send the text above to ${esc(CONFIG.email)}${CONFIG.phone?' or call '+esc(CONFIG.phone):''}.</p>`;
+    f.hidden = true; done.classList.add('on'); done.focus?.();
+    done.querySelector('[data-copy]').onclick = async ev => { try { await navigator.clipboard.writeText(text); ev.target.textContent = 'Copied'; } catch { ev.target.textContent = 'Select the text to copy'; } };
+    done.querySelector('[data-edit]').onclick = () => { done.classList.remove('on'); f.hidden = false; };
+  }); };
+const v = s => $(s).value.trim();
+handle('#f-book', 'Workstation booking enquiry', () =>
+  `Workstation booking enquiry\nName: ${v('#b-name')}\nCompany: ${v('#b-co')||'-'}\nEmail: ${v('#b-email')}\nMobile: ${v('#b-phone')}\nWorkstations: ${v('#b-n')}\nRental type: ${v('#b-t')}\nDates: ${v('#b-s')} to ${v('#b-e')}\nRequirements: ${v('#b-x')||'-'}`,
+  () => !okEmail(v('#b-email')) ? 'Please enter a valid email address.' : !okPhone(v('#b-phone')) ? 'Please enter a 10-digit mobile number.' : (+v('#b-n')<1) ? 'Please enter at least 1 workstation.' : v('#b-e') < v('#b-s') ? 'The end date must be on or after the start date.' : '');
+handle('#f-room', 'Meeting room enquiry', () =>
+  `Meeting room enquiry\nRoom: ${v('#rm-room')}\nDuration: ${v('#rm-slot')}\nDate: ${v('#rm-date')}${v('#rm-time')?' at '+v('#rm-time'):''}\nName: ${v('#rm-name')}\nMobile: ${v('#rm-phone')}\nEmail: ${v('#rm-email')}\nNotes: ${v('#rm-notes')||'-'}`,
+  () => !okEmail(v('#rm-email')) ? 'Please enter a valid email address.' : !okPhone(v('#rm-phone')) ? 'Please enter a 10-digit mobile number.' : '');
+handle('#f-contact', 'Website enquiry', () => `Website enquiry\nName: ${v('#c-name')}\nEmail: ${v('#c-email')}\nMobile: ${v('#c-phone')||'-'}\n\n${v('#c-msg')}`,
+  () => !okEmail(v('#c-email')) ? 'Please enter a valid email address.' : '');
+
+/* contact details */
+$('#kv').innerHTML = `<li><b>Email</b><a href="mailto:${CONFIG.email}">${esc(CONFIG.email)}</a></li><li><b>Location</b>${esc(CONFIG.address)}</li>` + (CONFIG.phone ? `<li><b>Phone</b><a href="tel:${CONFIG.phone.replace(/\s/g,'')}">${esc(CONFIG.phone)}</a></li>` : '');
+$('#c-cta').innerHTML = (CONFIG.whatsapp ? `<a class="btn y" target="_blank" rel="noopener" href="${waLink('Hello, I would like to enquire about renting a workstation.')}">Chat on WhatsApp</a>` : '') + `<a class="btn b" href="mailto:${CONFIG.email}">Email us</a><a class="btn o" href="#book" style="color:var(--blue)">Booking enquiry</a>`;
+$('#map').innerHTML = CONFIG.mapUrl ? `<div><h3>Find us</h3><p>${esc(CONFIG.address)}</p><a class="btn b" href="${esc(CONFIG.mapUrl)}" target="_blank" rel="noopener">Open in Google Maps</a></div>` : `<div><h3>Map coming soon</h3><p style="margin:0">${esc(CONFIG.address)}</p></div>`;
+$('#f-contact-info').innerHTML = `<a href="mailto:${CONFIG.email}">${esc(CONFIG.email)}</a>${CONFIG.phone?'<br>'+esc(CONFIG.phone):''}`;
+const wa = $('#wa'); if (CONFIG.whatsapp) { wa.href = waLink('Hello, I would like to enquire about renting a workstation.'); wa.target = '_blank'; wa.rel = 'noopener'; } else wa.remove();
+$('#yr').textContent = new Date().getFullYear();
+
+/* routing */
+const views = $$('.view').map(s=>s.id.slice(2));
+const route = () => { let h = location.hash.slice(1); if (h==='room-form') return; if (!views.includes(h)) h = 'home';
+  $$('.view').forEach(s=>s.classList.toggle('on', s.id==='v-'+h));
+  $$('nav a').forEach(a=>a.toggleAttribute('aria-current', a.getAttribute('href')==='#'+h));
+  document.title = $('#v-'+h).dataset.title; $('#nav').classList.remove('open'); $('#menu').setAttribute('aria-expanded','false'); window.scrollTo(0,0); };
+addEventListener('hashchange', route); route();
+$('#menu').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', o); };
+}
+</script>
+</body>
+</html>
